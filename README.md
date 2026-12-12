@@ -1,5 +1,9 @@
 # ZeroPoint Copy Pasta
 
+<p align="center">
+  <img src="image.png" alt="A ziti noodle in a chef's hat with a scraggly mustache, tossing ones and zeros in a frying pan" width="320">
+</p>
+
 A Tampermonkey userscript that restores copy and paste between your computer
 and a Skillable (labondemand.com) lab VM when the lab is embedded in the
 Zero-Point Security course player.
